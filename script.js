@@ -1,8 +1,9 @@
+
 const PRODUCTS = [
   {
     id: 1,
     name: "Vestido Infantil Cereja",
-    category: "Meninas",
+    categories: ["Vestidos"],
     tags: ["Mais Vendido", "Novo"],
     price: 41.90,
     sizes: ["4", "6"],
@@ -31,13 +32,13 @@ const PRODUCTS = [
         ]
       }
     ],
-    fabric: "Vestido infantil três marias com babados nos ombros, estampa de cerejinhas e tecido leve e respirável. Disponível nas variações Azul Céu e Rosa.",
+    fabric: "Vestido infantil três marias com babados nos ombros, estampa de cerejinhas e caimento leve para o dia a dia. Disponível nas variações Azul Céu e Rosa.",
     svgType: "vestido"
   },
   {
     id: 2,
     name: "Conjunto Infantil Menina Regata Flores e Short listrado",
-    category: "Conjuntos",
+    categories: ["Meninas", "Conjuntos"],
     tags: ["Novo", "Mais Vendido"],
     price: 44.90,
     sizes: ["4", "6", "8"],
@@ -68,19 +69,223 @@ const PRODUCTS = [
     ],
     fabric: "Conjunto infantil composto por regata canelada com aplicação de florzinhas no decote e short listrado de cintura franzida com laço frontal. Fresquinho e confortável para brincar.",
     svgType: "conjunto_dino"
+  },
+  {
+    id: 3,
+    name: "Vestido Infantil Menina Estampado — Corações rosa",
+    categories: ["Vestidos"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 44.90,
+    sizes: ["6"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "Corações rosa",
+        hex: "#F472B6",
+        accent: "#DB2777",
+        image: "img/produtos/vestido-estampado-coracoes-1.jpg",
+        gallery: [
+          "img/produtos/vestido-estampado-coracoes-1.jpg",
+          "img/produtos/vestido-estampado-coracoes-2.jpg"
+        ]
+      }
+    ],
+    fabric: "Vestido infantil três marias com babados delicados nos ombros e estampa de corações rosa em listras coloridas.",
+    svgType: "vestido"
+  },
+  {
+    id: 4,
+    name: "Vestido Infantil Menina Estampado — Borboletas",
+    categories: ["Vestidos"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 44.90,
+    sizes: ["4", "6"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "Borboletas",
+        hex: "#93C5FD",
+        accent: "#38BDF8",
+        image: "img/produtos/vestido-estampado-borboletas-1.jpg",
+        gallery: [
+          "img/produtos/vestido-estampado-borboletas-1.jpg",
+          "img/produtos/vestido-estampado-borboletas-2.jpg"
+        ]
+      }
+    ],
+    fabric: "Vestido infantil três marias com babados delicados nos ombros e estampa de borboletas em listras coloridas.",
+    svgType: "vestido"
+  },
+  {
+    id: 5,
+    name: "Vestido Infantil Menina Estampado — Stitch",
+    categories: ["Vestidos"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 44.90,
+    sizes: ["6"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "Stitch",
+        hex: "#F472B6",
+        accent: "#DB2777",
+        image: "img/produtos/vestido-estampado-stitch-1.jpg",
+        gallery: [
+          "img/produtos/vestido-estampado-stitch-1.jpg"
+        ]
+      }
+    ],
+    fabric: "Vestido infantil três marias em tom rosa com alças de amarrar e estampa temática do Stitch.",
+    svgType: "vestido"
+  },
+  {
+    id: 6,
+    name: "Vestido Infantil Menina Estampado — corações pastéis",
+    categories: ["Vestidos"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 44.90,
+    sizes: ["6"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "corações pastéis",
+        hex: "#DDD6FE",
+        accent: "#8B5CF6",
+        image: "img/produtos/vestido-estampado-coracoes-pasteis-1.jpg",
+        gallery: [
+          "img/produtos/vestido-estampado-coracoes-pasteis-1.jpg"
+        ]
+      }
+    ],
+    fabric: "Vestido infantil três marias com babados nos ombros e estampa de corações em tons pastéis sobre listras suaves.",
+    svgType: "vestido"
+  },
+  {
+    id: 7,
+    name: "Vestido Infantil Ano Novo Branco e Dourado com Flores",
+    categories: ["Vestidos", "Ofertas de Fim de Ano"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 54.90,
+    sizes: ["G", "GG"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "Branco & Dourado",
+        hex: "#faf6e7",
+        accent: "#D97706",
+        image: "img/produtos/vestido-ano-novo-dourado-1.jpg",
+        gallery: [
+          "img/produtos/vestido-ano-novo-dourado-1.jpg",
+          "img/produtos/vestido-ano-novo-dourado-2.jpg"
+        ]
+      }
+    ],
+    fabric: "Vestido infantil de alcinhas com faixa para amarração na cintura, fundo branco e delicada estampa floral dourada. Ideal para festas e Ano Novo.",
+    svgType: "vestido"
+  },
+  {
+    id: 8,
+    name: "Vestido Infantil Natalino Vermelo e com Flores Brancas",
+    categories: [ "Ofertas de Fim de Ano", "Conjuntos"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 59.90,
+    sizes: ["8", "10"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "Vermelho & Branco",
+        hex: "#ff0000",
+        accent: "#D97706",
+        image: "img/produtos/conjunto-natal-vermelho-1.jpg",
+        gallery: [
+          "img/produtos/conjunto-natal-vermelho-1.jpg",
+          "img/produtos/conjunto-natal-vermelho-2.jpg",
+          "img/produtos/conjunto-natal-vermelho-3.jpg",
+          "img/produtos/conjunto-natal-vermelho-4.jpg"
+        ]
+      }
+    ],
+    fabric: "Vestido infantil de alcinhas com faixa para amarração na cintura, fundo branco e delicada estampa floral dourada. Ideal para festas e Ano Novo.",
+    svgType: "vestido"
+  },
+  {
+    id: 9,
+    name: "Short Jeans Infantil Menina",
+    categories: ["Shorts"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 69.90,
+    sizes: ["4", "6", "8", "10"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "Pedraria",
+        hex: "#93C5FD",
+        accent: "#2563EB",
+        image: "img/produtos/short-jeans-pedraria-1.jpg",
+        gallery: [
+          "img/produtos/short-jeans-pedraria-1.jpg",
+          "img/produtos/short-jeans-pedraria-2.jpg"
+        ]
+      },
+      {
+        name: "Coração Bordado",
+        hex: "#F9A8D4",
+        accent: "#DB2777",
+        image: "img/produtos/short-jeans-coracao-1.jpg",
+        gallery: [
+          "img/produtos/short-jeans-coracao-1.jpg",
+          "img/produtos/short-jeans-coracao-2.jpg"
+        ]
+      }
+    ],
+    fabric: "Short jeans infantil com cinto rosa de fivela de coração, disponível nas variações Pedraria e Coração Bordado.",
+    svgType: "short"
+  },
+
+    {
+    id: 10,
+    name: "Vestido Infantil 3 Laços",
+    categories: ["Vestidos"],
+    tags: ["Novo", "Mais Vendido"],
+    price: 29.99,
+    sizes: ["4", "6"],
+    defaultColorIndex: 0,
+    colors: [
+      {
+        name: "Pedraria",
+        hex: "#93C5FD",
+        accent: "#2563EB",
+        image: "img/produtos/vestido-3-laços.jpg",
+        gallery: [
+          "img/produtos/vestido-azul-3-laços-1.jpg",
+          "img/produtos/vestido-azul-3-laços-2.jpg"
+        ]
+      },
+      {
+        name: "Coração Bordado",
+        hex: "#F9A8D4",
+        accent: "#DB2777",
+        image: "img/produtos/short-jeans-coracao-1.jpg",
+        gallery: [
+          "img/produtos/vestido-rosa-3-laços-1.jpg",
+          "img/produtos/vestido-rosa-3-laços-2.jpg"
+        ]
+      }
+    ],
+    fabric: "Short jeans infantil com cinto rosa de fivela de coração, disponível nas variações Pedraria e Coração Bordado.",
+    svgType: "short"
   }
 ];
 
 const CATEGORIES = [
   "Todos",
-  "Meninas",
-  "Meninos",
-  "Bebês 0-2 anos",
+  "Shorts",
+  "Vestidos",
   "Conjuntos",
-  "Calçados"
+  "Ofertas de Fim de Ano"
 ];
 
-const SIZES = ["Todos", "2", "4", "6", "8", "10"];
+const SIZES = ["Todos", "2", "4", "6", "8", "10", "G", "GG"];
 
 const state = {
   category: "Todos",
@@ -101,6 +306,13 @@ const formatBRL = (val) =>
     style: "currency",
     currency: "BRL"
   });
+
+function getProductCategories(product) {
+  if (Array.isArray(product.categories) && product.categories.length > 0) {
+    return product.categories;
+  }
+  return product.category ? [product.category] : [];
+}
 
 function saveState() {
   localStorage.setItem("beaKids_cart", JSON.stringify(state.cart));
@@ -148,16 +360,20 @@ function renderCategoryNav() {
 
   nav.innerHTML = CATEGORIES.map((cat) => {
     const active = state.category === cat;
+    const isEndOfYear = cat === "Ofertas de Fim de Ano";
+    const label = isEndOfYear ? "ofertas de fim ano" : cat;
     return `
       <button
         onclick="filterByCategory('${cat}')"
         class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
           active
             ? "bg-sky-500 text-white shadow-sm"
+            : isEndOfYear
+            ? "bg-amber-100 hover:bg-amber-200 text-amber-800"
             : "bg-slate-100 hover:bg-sky-50 text-slate-600 hover:text-sky-600"
         }"
       >
-        ${cat}
+        ${label}
       </button>
     `;
   }).join("");
@@ -189,7 +405,10 @@ function getFilteredProducts() {
   let list = [...PRODUCTS];
 
   if (state.category && state.category !== "Todos") {
-    list = list.filter((p) => p.category.toLowerCase() === state.category.toLowerCase());
+    const targetCat = state.category.toLowerCase();
+    list = list.filter((p) =>
+      getProductCategories(p).some((c) => c.toLowerCase() === targetCat)
+    );
   }
 
   if (state.size && state.size !== "Todos") {
@@ -201,7 +420,7 @@ function getFilteredProducts() {
     list = list.filter(
       (p) =>
         p.name.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
+        getProductCategories(p).some((c) => c.toLowerCase().includes(q)) ||
         p.fabric.toLowerCase().includes(q) ||
         p.colors.some((c) => c.name.toLowerCase().includes(q))
     );
@@ -232,8 +451,10 @@ function renderProducts() {
   const items = getFilteredProducts();
 
   if (titleEl) {
+    const displayCat =
+      state.category === "Ofertas de Fim de Ano" ? "ofertas de fim ano" : state.category;
     titleEl.textContent =
-      state.category === "Todos" ? "Nossa Coleção Encantada" : `Coleção • ${state.category}`;
+      state.category === "Todos" ? "Nossa Coleção Encantada" : `Coleção • ${displayCat}`;
   }
 
   if (countText) {
@@ -257,6 +478,7 @@ function renderProducts() {
       const activeColor = product.colors[colorIdx] || product.colors[0];
       const activeSize = getSelectedSize(product);
       const isWishlisted = state.wishlist.includes(product.id);
+      const prodCats = getProductCategories(product);
 
       return `
         <article class="product-card bg-white rounded-3xl border border-slate-100 shadow-card overflow-hidden flex flex-col justify-between">
@@ -290,8 +512,13 @@ function renderProducts() {
             </div>
 
             <div class="p-4 space-y-3">
-              <div class="flex items-center justify-between text-xs text-slate-400 font-bold">
-                <span>${product.category}</span>
+              <div class="flex flex-wrap gap-1 text-[11px] font-bold">
+                ${prodCats
+                  .map(
+                    (cat) =>
+                      `<span class="px-2 py-0.5 rounded-full bg-sky-50 text-sky-700">${cat === "Ofertas de Fim de Ano" ? "ofertas de fim ano" : cat}</span>`
+                  )
+                  .join("")}
               </div>
 
               <h3
@@ -355,8 +582,9 @@ function renderProducts() {
           </div>
 
           <div class="px-4 pb-4 pt-2 border-t border-slate-50 space-y-3">
-            <div class="flex items-baseline gap-2">
+            <div class="flex items-center justify-between gap-2">
               <span class="font-display font-bold text-xl text-sky-600">${formatBRL(product.price)}</span>
+              <span class="text-[11px] font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">Frete Grátis</span>
             </div>
 
             <div class="grid grid-cols-5 gap-2">
@@ -421,9 +649,55 @@ function clearSearch() {
   handleSearch("");
 }
 
-function handleSort(sortValue) {
+function toggleSortMenu(forceState) {
+  const menu = document.getElementById("sortMenu");
+  const button = document.getElementById("sortMenuButton");
+  if (!menu || !button) return;
+
+  const shouldOpen = typeof forceState === "boolean"
+    ? forceState
+    : menu.classList.contains("hidden");
+
+  menu.classList.toggle("hidden", !shouldOpen);
+  button.setAttribute("aria-expanded", String(shouldOpen));
+}
+
+function updateSortButton(sortValue) {
+  const content = document.getElementById("sortButtonContent");
+  if (!content) return;
+
+  const options = {
+    relevance: `
+      <svg viewBox="0 0 36 36" class="w-6 h-6 shrink-0" aria-hidden="true" focusable="false">
+        <path d="M18 2.8l3.1 9.1 9.1 3.1-9.1 3.1-3.1 9.1-3.1-9.1-9.1-3.1 9.1-3.1L18 2.8Z" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.3" stroke-linejoin="round"/>
+        <path d="M28.1 22.4l1.4 4.1 4.1 1.4-4.1 1.4-1.4 4.1-1.4-4.1-4.1-1.4 4.1-1.4 1.4-4.1Z" fill="#FDBA74" stroke="#F97316" stroke-width=".9" stroke-linejoin="round"/>
+        <path d="M7.1 2.5l1.1 3.2 3.2 1.1-3.2 1.1-1.1 3.2L6 7.9 2.8 6.8 6 5.7l1.1-3.2Z" fill="#FDE68A" stroke="#F59E0B" stroke-width=".8" stroke-linejoin="round"/>
+      </svg>
+      <span>Relevância</span>`,
+    "price-asc": `
+      <svg viewBox="0 0 24 24" class="w-5 h-5 shrink-0" fill="none" aria-hidden="true" focusable="false">
+        <path d="M12 19V5m0 0L6.5 10.5M12 5l5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Menor preço</span>`,
+    "price-desc": `
+      <svg viewBox="0 0 24 24" class="w-5 h-5 shrink-0 rotate-180" fill="none" aria-hidden="true" focusable="false">
+        <path d="M12 19V5m0 0L6.5 10.5M12 5l5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Maior preço</span>`
+  };
+
+  content.innerHTML = options[sortValue] || options.relevance;
+}
+
+function selectSort(sortValue) {
   state.sort = sortValue;
+  updateSortButton(sortValue);
+  toggleSortMenu(false);
   renderProducts();
+}
+
+function handleSort(sortValue) {
+  selectSort(sortValue);
 }
 
 function resetFilters() {
@@ -432,8 +706,8 @@ function resetFilters() {
   state.search = "";
   state.sort = "relevance";
 
-  const sortSelect = document.getElementById("sortSelect");
-  if (sortSelect) sortSelect.value = "relevance";
+  updateSortButton("relevance");
+  toggleSortMenu(false);
 
   handleSearch("");
   renderCategoryNav();
@@ -462,6 +736,8 @@ function renderProductModalContent(product) {
   const gallery = colorObj.gallery && colorObj.gallery.length ? colorObj.gallery : [colorObj.image];
   const activePhoto = gallery[state.modalPhotoIndex] || colorObj.image;
   const selectedSize = getSelectedSize(product);
+  const gridColsClass = gallery.length >= 3 ? "grid-cols-3" : "grid-cols-2";
+  const prodCats = getProductCategories(product);
 
   const content = document.getElementById("productModalContent");
   content.innerHTML = `
@@ -474,7 +750,7 @@ function renderProductModalContent(product) {
           onerror="this.src='https://placehold.co/600x750/FCE7F3/BE185D?text=B%26A+Kids'"
         />
       </div>
-      <div class="grid grid-cols-3 gap-2.5">
+      <div class="grid ${gridColsClass} gap-2.5">
         ${gallery
           .map(
             (imgSrc, idx) => `
@@ -495,14 +771,23 @@ function renderProductModalContent(product) {
 
     <div class="md:col-span-6 p-6 sm:p-7 flex flex-col justify-between space-y-5">
       <div class="space-y-4">
-        <div class="flex items-center gap-2 text-xs font-extrabold text-pink-600 bg-pastel-pink w-fit px-3 py-1 rounded-full">
-          <span>${product.category}</span>
+        <div class="flex flex-wrap gap-1.5">
+          ${prodCats
+            .map(
+              (cat) => `
+            <span class="text-xs font-extrabold text-pink-600 bg-pastel-pink px-3 py-1 rounded-full">
+              ${cat === "Ofertas de Fim de Ano" ? "ofertas de fim ano" : cat}
+            </span>
+          `
+            )
+            .join("")}
         </div>
 
         <h2 class="font-display font-bold text-2xl text-slate-800">${product.name}</h2>
 
-        <div class="flex items-baseline gap-3">
+        <div class="flex items-center gap-3">
           <span class="font-display font-bold text-3xl text-sky-600">${formatBRL(product.price)}</span>
+          <span class="text-xs font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full">🚚 Frete Grátis Brasil</span>
         </div>
 
         <p class="text-sm text-slate-600 leading-relaxed">${product.fabric}</p>
@@ -645,6 +930,7 @@ function renderWishlistItems() {
       if (!p) return "";
       const col = p.colors[getSelectedColorIndex(p)] || p.colors[0];
       return `
+
         <div class="flex items-center gap-3 p-3 rounded-2xl bg-slate-50 border border-slate-100">
           <img src="${col.image}" alt="${p.name}" class="w-16 h-20 object-cover object-top rounded-xl" />
           <div class="flex-1 min-w-0">
@@ -760,8 +1046,7 @@ function renderCart() {
   const subtotal = state.cart.reduce((acc, item) => acc + item.price * item.qty, 0);
   const discount = state.coupon ? subtotal * (state.coupon.percent / 100) : 0;
   const afterDiscount = Math.max(0, subtotal - discount);
-  const freeShippingThreshold = 199;
-  const shipping = subtotal === 0 ? 0 : afterDiscount >= freeShippingThreshold ? 0 : 19.9;
+  const shipping = 0;
   const total = afterDiscount + shipping;
 
   if (subtitle) subtitle.textContent = `${totalQty} ${totalQty === 1 ? "item selecionado" : "itens selecionados"}`;
@@ -792,14 +1077,13 @@ function renderCart() {
     }
   }
 
-  const pct = Math.min(100, Math.round((afterDiscount / freeShippingThreshold) * 100));
-  if (freeShippingPercent) freeShippingPercent.textContent = `${pct}%`;
-  if (freeShippingBar) freeShippingBar.style.width = `${pct}%`;
+  const hasFreeShipping = subtotal > 0;
+  if (freeShippingPercent) freeShippingPercent.textContent = hasFreeShipping ? "100%" : "Grátis";
+  if (freeShippingBar) freeShippingBar.style.width = hasFreeShipping ? "100%" : "0%";
   if (freeShippingText) {
-    freeShippingText.textContent =
-      afterDiscount >= freeShippingThreshold
-        ? "Parabéns! Você ganhou Frete Grátis!"
-        : `Faltam ${formatBRL(Math.max(0, freeShippingThreshold - afterDiscount))} para Frete Grátis!`;
+    freeShippingText.textContent = hasFreeShipping
+      ? "Frete Grátis Brasil garantido no seu pedido!"
+      : "Frete Grátis Brasil sem valor mínimo!";
   }
 
   if (subtotalEl) subtotalEl.textContent = formatBRL(subtotal);
@@ -813,7 +1097,7 @@ function renderCart() {
       discountRow.classList.remove("flex");
     }
   }
-  if (shippingEl) shippingEl.textContent = shipping === 0 && subtotal > 0 ? "Grátis" : formatBRL(shipping);
+  if (shippingEl) shippingEl.textContent = "Grátis";
   if (totalEl) totalEl.textContent = formatBRL(total);
 }
 
@@ -841,7 +1125,10 @@ function openCheckoutModal() {
 
   body.innerHTML = `
     <form onsubmit="finishOrder(event)" class="space-y-4">
-      <h4 class="font-display font-bold text-lg text-slate-800">Resumo do Pedido (${formatBRL(total)})</h4>
+      <div class="flex items-center justify-between">
+        <h4 class="font-display font-bold text-lg text-slate-800">Resumo do Pedido (${formatBRL(total)})</h4>
+        <span class="text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Frete Grátis</span>
+      </div>
       <input type="text" required placeholder="Nome completo" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm" />
       <input type="email" required placeholder="E-mail para confirmação" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm" />
       <input type="text" required placeholder="Endereço de entrega (Rua, número, bairro, cidade)" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm" />
@@ -879,17 +1166,29 @@ function handleNewsletter(event) {
   event.preventDefault();
   const input = document.getElementById("newsletterEmail");
   if (input) input.value = "";
-  showToast("Cadastro realizado! Use o cupom BEMVINDO10 na sua compra ✨", "success");
+  showToast("Cadastro realizado! Você receberá nossas novidades ✨", "success");
 }
 
 function openSizeGuideStandalone() {
-  showToast("Tamanhos 2 a 10 anos • 1ª troca grátis em até 30 dias.", "info");
+  showToast("Tamanhos disponíveis: 2, 4, 6, 8, 10, G e GG.", "info");
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   renderCategoryNav();
   renderSizeFilters();
+  updateSortButton(state.sort);
   renderProducts();
   updateBadges();
   renderCart();
+
+  document.addEventListener("click", (event) => {
+    const wrapper = document.getElementById("sortDropdown");
+    if (wrapper && !wrapper.contains(event.target)) {
+      toggleSortMenu(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") toggleSortMenu(false);
+  });
 });
